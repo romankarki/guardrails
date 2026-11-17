@@ -1,0 +1,11 @@
+.venv/
+data/raw/*
+data/processed/*
+results/models/*
+results/preds/*
+!**/.gitkeep
+__pycache__/
+.env
+node_modules/
+.ipynb_checkpoints/
+results/ollama_serve.log

@@ -1,0 +1,43 @@
+[B/qwen3:4b/zero_shot] 95 items to classify (5 already done)
+[B/qwen3:4b/zero_shot] 10/95 done, 7.2s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] 20/95 done, 6.3s per item, running acc=0.840
+[B/qwen3:4b/zero_shot] 30/95 done, 6.4s per item, running acc=0.829
+[B/qwen3:4b/zero_shot] 40/95 done, 6.1s per item, running acc=0.822
+[B/qwen3:4b/zero_shot] 50/95 done, 6.1s per item, running acc=0.764
+[B/qwen3:4b/zero_shot] 60/95 done, 6.0s per item, running acc=0.754
+[B/qwen3:4b/zero_shot] 70/95 done, 5.9s per item, running acc=0.787
+[B/qwen3:4b/zero_shot] 80/95 done, 5.9s per item, running acc=0.776
+[B/qwen3:4b/zero_shot] 90/95 done, 5.9s per item, running acc=0.758
+[B/qwen3:4b/zero_shot] 95/95 done, 5.9s per item, running acc=0.770
+[B/qwen3:4b/zero_shot] DONE -> llmlocal_B_qwen3-4b-nothink_zero_shot.parquet
+[A/qwen3:4b/zero_shot] 100 items to classify (0 already done)
+[A/qwen3:4b/zero_shot] 10/100 done, 10.9s per item, running acc=0.700
+[A/qwen3:4b/zero_shot] 20/100 done, 9.7s per item, running acc=0.600
+[A/qwen3:4b/zero_shot] 30/100 done, 9.5s per item, running acc=0.600
+[A/qwen3:4b/zero_shot] 40/100 done, 10.1s per item, running acc=0.625
+[A/qwen3:4b/zero_shot] 50/100 done, 9.9s per item, running acc=0.620
+[A/qwen3:4b/zero_shot] 60/100 done, 9.6s per item, running acc=0.633
+[A/qwen3:4b/zero_shot] 70/100 done, 10.0s per item, running acc=0.629
+[A/qwen3:4b/zero_shot] 80/100 done, 9.8s per item, running acc=0.600
+[A/qwen3:4b/zero_shot] 90/100 done, 9.5s per item, running acc=0.578
+[A/qwen3:4b/zero_shot] 100/100 done, 9.4s per item, running acc=0.570
+[A/qwen3:4b/zero_shot] DONE -> llmlocal_A_qwen3-4b-nothink_zero_shot.parquet
+STAGE nothink complete
+[B/qwen3:4b/zero_shot] 55 items to classify (5 already done)
+[B/qwen3:4b/zero_shot] 10/55 done, 151.2s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] 20/55 done, 145.2s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] 30/55 done, 137.9s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] 40/55 done, 143.1s per item, running acc=0.778
+[B/qwen3:4b/zero_shot] 50/55 done, 146.5s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] 55/55 done, 153.8s per item, running acc=0.800
+[B/qwen3:4b/zero_shot] DONE -> llmlocal_B_qwen3-4b-think_zero_shot.parquet
+[A/qwen3:4b/zero_shot] 60 items to classify (0 already done)
+[A/qwen3:4b/zero_shot] 10/60 done, 156.9s per item, running acc=0.500
+[A/qwen3:4b/zero_shot] 20/60 done, 167.1s per item, running acc=0.650
+[A/qwen3:4b/zero_shot] 30/60 done, 166.4s per item, running acc=0.733
+[A/qwen3:4b/zero_shot] 40/60 done, 160.1s per item, running acc=0.725
+[A/qwen3:4b/zero_shot] 50/60 done, 156.3s per item, running acc=0.760
+[A/qwen3:4b/zero_shot] 60/60 done, 157.6s per item, running acc=0.750
+[A/qwen3:4b/zero_shot] DONE -> llmlocal_A_qwen3-4b-think_zero_shot.parquet
+STAGE think complete
+QUEUE DONE

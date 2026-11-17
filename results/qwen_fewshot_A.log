@@ -1,0 +1,12 @@
+[A/qwen3:4b/few_shot] 100 items to classify (0 already done)
+[A/qwen3:4b/few_shot] 10/100 done, 15.8s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 20/100 done, 14.4s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 30/100 done, 14.0s per item, running acc=0.833
+[A/qwen3:4b/few_shot] 40/100 done, 14.5s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 50/100 done, 14.2s per item, running acc=0.820
+[A/qwen3:4b/few_shot] 60/100 done, 13.6s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 70/100 done, 14.2s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 80/100 done, 13.9s per item, running acc=0.825
+[A/qwen3:4b/few_shot] 90/100 done, 13.5s per item, running acc=0.800
+[A/qwen3:4b/few_shot] 100/100 done, 13.3s per item, running acc=0.790
+[A/qwen3:4b/few_shot] DONE -> llmlocal_A_qwen3-4b-nothink_few_shot.parquet

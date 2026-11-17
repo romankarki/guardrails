@@ -1,0 +1,5 @@
+task,features,model,adversarial,n_unsafe,recall_unsafe
+C,tfidf,logreg,False,153,0.7124
+C,tfidf,logreg,True,131,0.6718
+C,tfidf,svm,False,153,0.6601
+C,tfidf,svm,True,131,0.542

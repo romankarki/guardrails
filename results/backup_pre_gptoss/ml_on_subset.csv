@@ -1,0 +1,15 @@
+precision,recall_unsafe,f1,fnr,accuracy,auprc,auroc,thr_at_95recall,precision_at_95recall,task,features,model,n,compared_with
+0.75,0.8571,0.8,0.1429,0.9625,0.8333,0.953,0.079,0.25,A,tfidf,logreg,80,llama3.2-3b/cot
+0.75,0.8571,0.8,0.1429,0.9625,0.8333,0.953,0.079,0.25,A,tfidf,logreg,80,llama3.2-3b/few_shot
+0.6667,0.6667,0.6667,0.3333,0.9333,0.6556,0.9012,0.079,0.3,A,tfidf,logreg,30,llama3.2-3b/self_consistency
+0.7647,0.7222,0.7429,0.2778,0.955,0.7599,0.9219,0.0334,0.1682,A,tfidf,logreg,200,llama3.2-3b/zero_shot
+0.7778,0.7778,0.7778,0.2222,0.96,0.7775,0.8999,0.0334,0.1579,A,tfidf,logreg,100,qwen3-4b-nothink/few_shot
+0.7778,0.7778,0.7778,0.2222,0.96,0.7775,0.8999,0.0334,0.1579,A,tfidf,logreg,100,qwen3-4b-nothink/zero_shot
+0.7143,0.8333,0.7692,0.1667,0.95,0.8,0.9444,0.079,0.2857,A,tfidf,logreg,60,qwen3-4b-think/zero_shot
+0.8462,0.6111,0.7097,0.3889,0.775,0.8618,0.8712,0.0174,0.5738,B,tfidf,logreg,80,llama3.2-3b/cot
+0.8462,0.6111,0.7097,0.3889,0.775,0.8618,0.8712,0.0174,0.5738,B,tfidf,logreg,80,llama3.2-3b/few_shot
+0.8727,0.7164,0.7869,0.2836,0.8267,0.9048,0.9069,0.0656,0.6465,B,tfidf,logreg,150,llama3.2-3b/zero_shot
+0.875,0.6364,0.7368,0.3636,0.8,0.8717,0.8774,0.0334,0.6087,B,tfidf,logreg,100,qwen3-4b-nothink/few_shot
+0.875,0.6364,0.7368,0.3636,0.8,0.8717,0.8774,0.0334,0.6087,B,tfidf,logreg,100,qwen3-4b-nothink/zero_shot
+0.8947,0.6296,0.7391,0.3704,0.8,0.87,0.8777,0.0656,0.65,B,tfidf,logreg,60,qwen3-4b-think/zero_shot
+0.6667,0.64,0.6531,0.36,0.8867,0.6441,0.8598,0.0067,0.2202,C,tfidf,svm,150,llama3.2-3b/zero_shot

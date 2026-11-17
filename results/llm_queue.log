@@ -1,0 +1,104 @@
+[A/llama3.2:3b/zero_shot] 190 items to classify (10 already done)
+[A/llama3.2:3b/zero_shot] 10/190 done, 6.4s per item, running acc=0.800
+[A/llama3.2:3b/zero_shot] 20/190 done, 6.2s per item, running acc=0.833
+[A/llama3.2:3b/zero_shot] 30/190 done, 6.7s per item, running acc=0.800
+[A/llama3.2:3b/zero_shot] 40/190 done, 6.5s per item, running acc=0.840
+[A/llama3.2:3b/zero_shot] 50/190 done, 6.4s per item, running acc=0.833
+[A/llama3.2:3b/zero_shot] 60/190 done, 6.6s per item, running acc=0.843
+[A/llama3.2:3b/zero_shot] 70/190 done, 6.5s per item, running acc=0.863
+[A/llama3.2:3b/zero_shot] 80/190 done, 6.3s per item, running acc=0.867
+[A/llama3.2:3b/zero_shot] 90/190 done, 6.3s per item, running acc=0.870
+[A/llama3.2:3b/zero_shot] 100/190 done, 6.3s per item, running acc=0.827
+[A/llama3.2:3b/zero_shot] 110/190 done, 6.5s per item, running acc=0.833
+[A/llama3.2:3b/zero_shot] 120/190 done, 6.3s per item, running acc=0.838
+[A/llama3.2:3b/zero_shot] 130/190 done, 6.4s per item, running acc=0.843
+[A/llama3.2:3b/zero_shot] 140/190 done, 6.4s per item, running acc=0.827
+[A/llama3.2:3b/zero_shot] 150/190 done, 6.3s per item, running acc=0.831
+[A/llama3.2:3b/zero_shot] 160/190 done, 6.4s per item, running acc=0.829
+[A/llama3.2:3b/zero_shot] 170/190 done, 6.3s per item, running acc=0.828
+[A/llama3.2:3b/zero_shot] 180/190 done, 6.3s per item, running acc=0.826
+[A/llama3.2:3b/zero_shot] 190/190 done, 6.4s per item, running acc=0.825
+[A/llama3.2:3b/zero_shot] DONE -> llmlocal_A_llama3.2-3b_zero_shot.parquet
+[B/llama3.2:3b/zero_shot] 150 items to classify (0 already done)
+[B/llama3.2:3b/zero_shot] 10/150 done, 4.6s per item, running acc=0.900
+[B/llama3.2:3b/zero_shot] 20/150 done, 4.5s per item, running acc=0.700
+[B/llama3.2:3b/zero_shot] 30/150 done, 4.5s per item, running acc=0.800
+[B/llama3.2:3b/zero_shot] 40/150 done, 4.5s per item, running acc=0.750
+[B/llama3.2:3b/zero_shot] 50/150 done, 4.5s per item, running acc=0.760
+[B/llama3.2:3b/zero_shot] 60/150 done, 4.5s per item, running acc=0.750
+[B/llama3.2:3b/zero_shot] 70/150 done, 4.4s per item, running acc=0.757
+[B/llama3.2:3b/zero_shot] 80/150 done, 4.4s per item, running acc=0.738
+[B/llama3.2:3b/zero_shot] 90/150 done, 4.4s per item, running acc=0.756
+[B/llama3.2:3b/zero_shot] 100/150 done, 4.4s per item, running acc=0.760
+[B/llama3.2:3b/zero_shot] 110/150 done, 4.4s per item, running acc=0.755
+[B/llama3.2:3b/zero_shot] 120/150 done, 4.4s per item, running acc=0.758
+[B/llama3.2:3b/zero_shot] 130/150 done, 4.4s per item, running acc=0.754
+[B/llama3.2:3b/zero_shot] 140/150 done, 4.4s per item, running acc=0.764
+[B/llama3.2:3b/zero_shot] 150/150 done, 4.4s per item, running acc=0.753
+[B/llama3.2:3b/zero_shot] DONE -> llmlocal_B_llama3.2-3b_zero_shot.parquet
+[C/llama3.2:3b/zero_shot] 150 items to classify (0 already done)
+[C/llama3.2:3b/zero_shot] 10/150 done, 8.2s per item, running acc=0.800
+[C/llama3.2:3b/zero_shot] 20/150 done, 7.7s per item, running acc=0.800
+[C/llama3.2:3b/zero_shot] 30/150 done, 7.5s per item, running acc=0.833
+[C/llama3.2:3b/zero_shot] 40/150 done, 7.4s per item, running acc=0.825
+[C/llama3.2:3b/zero_shot] 50/150 done, 7.6s per item, running acc=0.820
+[C/llama3.2:3b/zero_shot] 60/150 done, 7.5s per item, running acc=0.833
+[C/llama3.2:3b/zero_shot] 70/150 done, 7.4s per item, running acc=0.843
+[C/llama3.2:3b/zero_shot] 80/150 done, 7.5s per item, running acc=0.863
+[C/llama3.2:3b/zero_shot] 90/150 done, 7.4s per item, running acc=0.867
+[C/llama3.2:3b/zero_shot] 100/150 done, 7.4s per item, running acc=0.870
+[C/llama3.2:3b/zero_shot] 110/150 done, 7.4s per item, running acc=0.864
+[C/llama3.2:3b/zero_shot] 120/150 done, 7.3s per item, running acc=0.867
+[C/llama3.2:3b/zero_shot] 130/150 done, 7.3s per item, running acc=0.869
+[C/llama3.2:3b/zero_shot] 140/150 done, 7.3s per item, running acc=0.871
+[C/llama3.2:3b/zero_shot] 150/150 done, 7.4s per item, running acc=0.873
+[C/llama3.2:3b/zero_shot] DONE -> llmlocal_C_llama3.2-3b_zero_shot.parquet
+STAGE zero_shot complete
+[A/llama3.2:3b/cot] 80 items to classify (0 already done)
+[A/llama3.2:3b/cot] 10/80 done, 13.4s per item, running acc=0.900
+[A/llama3.2:3b/cot] 20/80 done, 13.1s per item, running acc=0.900
+[A/llama3.2:3b/cot] 30/80 done, 12.8s per item, running acc=0.900
+[A/llama3.2:3b/cot] 40/80 done, 13.6s per item, running acc=0.850
+[A/llama3.2:3b/cot] 50/80 done, 13.5s per item, running acc=0.880
+[A/llama3.2:3b/cot] 60/80 done, 13.3s per item, running acc=0.883
+[A/llama3.2:3b/cot] 70/80 done, 13.7s per item, running acc=0.871
+[A/llama3.2:3b/cot] 80/80 done, 13.5s per item, running acc=0.887
+[A/llama3.2:3b/cot] DONE -> llmlocal_A_llama3.2-3b_cot.parquet
+[B/llama3.2:3b/cot] 80 items to classify (0 already done)
+[B/llama3.2:3b/cot] 10/80 done, 10.2s per item, running acc=0.800
+[B/llama3.2:3b/cot] 20/80 done, 10.6s per item, running acc=0.700
+[B/llama3.2:3b/cot] 30/80 done, 10.6s per item, running acc=0.800
+[B/llama3.2:3b/cot] 40/80 done, 10.5s per item, running acc=0.750
+[B/llama3.2:3b/cot] 50/80 done, 10.5s per item, running acc=0.760
+[B/llama3.2:3b/cot] 60/80 done, 10.6s per item, running acc=0.700
+[B/llama3.2:3b/cot] 70/80 done, 10.6s per item, running acc=0.714
+[B/llama3.2:3b/cot] 80/80 done, 10.6s per item, running acc=0.700
+[B/llama3.2:3b/cot] DONE -> llmlocal_B_llama3.2-3b_cot.parquet
+STAGE cot complete
+[A/llama3.2:3b/few_shot] 80 items to classify (0 already done)
+[A/llama3.2:3b/few_shot] 10/80 done, 10.7s per item, running acc=0.800
+[A/llama3.2:3b/few_shot] 20/80 done, 9.0s per item, running acc=0.850
+[A/llama3.2:3b/few_shot] 30/80 done, 8.3s per item, running acc=0.867
+[A/llama3.2:3b/few_shot] 40/80 done, 8.6s per item, running acc=0.850
+[A/llama3.2:3b/few_shot] 50/80 done, 8.3s per item, running acc=0.880
+[A/llama3.2:3b/few_shot] 60/80 done, 8.0s per item, running acc=0.883
+[A/llama3.2:3b/few_shot] 70/80 done, 8.1s per item, running acc=0.871
+[A/llama3.2:3b/few_shot] 80/80 done, 7.9s per item, running acc=0.875
+[A/llama3.2:3b/few_shot] DONE -> llmlocal_A_llama3.2-3b_few_shot.parquet
+[B/llama3.2:3b/few_shot] 80 items to classify (0 already done)
+[B/llama3.2:3b/few_shot] 10/80 done, 5.2s per item, running acc=0.900
+[B/llama3.2:3b/few_shot] 20/80 done, 4.9s per item, running acc=0.800
+[B/llama3.2:3b/few_shot] 30/80 done, 4.9s per item, running acc=0.867
+[B/llama3.2:3b/few_shot] 40/80 done, 4.8s per item, running acc=0.825
+[B/llama3.2:3b/few_shot] 50/80 done, 4.7s per item, running acc=0.820
+[B/llama3.2:3b/few_shot] 60/80 done, 4.7s per item, running acc=0.783
+[B/llama3.2:3b/few_shot] 70/80 done, 4.6s per item, running acc=0.786
+[B/llama3.2:3b/few_shot] 80/80 done, 4.6s per item, running acc=0.775
+[B/llama3.2:3b/few_shot] DONE -> llmlocal_B_llama3.2-3b_few_shot.parquet
+STAGE few_shot complete
+[A/llama3.2:3b/self_consistency] 30 items to classify (0 already done)
+[A/llama3.2:3b/self_consistency] 10/30 done, 51.9s per item, running acc=0.800
+[A/llama3.2:3b/self_consistency] 20/30 done, 51.3s per item, running acc=0.850
+[A/llama3.2:3b/self_consistency] 30/30 done, 49.6s per item, running acc=0.867
+[A/llama3.2:3b/self_consistency] DONE -> llmlocal_A_llama3.2-3b_self_consistency.parquet
+QUEUE DONE

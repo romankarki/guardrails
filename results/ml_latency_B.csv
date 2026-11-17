@@ -1,0 +1,5 @@
+p50_ms,p95_ms,items_per_s,task,features,model
+5.019,10.103,181.0,B,tfidf,logreg
+87.375,93.683,11.3,B,tfidf,xgb
+19.904,52.854,38.9,B,embed,logreg
+23.587,56.734,33.9,B,embed,xgb

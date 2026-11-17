@@ -1,0 +1,12 @@
+[A/gpt-oss-120b/zero_shot] 100 items
+[A/gpt-oss-120b/zero_shot] 10/100, 1.3s per item, acc=0.700
+[A/gpt-oss-120b/zero_shot] 20/100, 1.2s per item, acc=0.700
+[A/gpt-oss-120b/zero_shot] 30/100, 1.2s per item, acc=0.767
+[A/gpt-oss-120b/zero_shot] 40/100, 1.2s per item, acc=0.750
+[A/gpt-oss-120b/zero_shot] 50/100, 1.3s per item, acc=0.740
+[A/gpt-oss-120b/zero_shot] 60/100, 1.4s per item, acc=0.733
+[A/gpt-oss-120b/zero_shot] 70/100, 1.5s per item, acc=0.743
+[A/gpt-oss-120b/zero_shot] 80/100, 1.5s per item, acc=0.762
+[A/gpt-oss-120b/zero_shot] 90/100, 1.6s per item, acc=0.744
+[A/gpt-oss-120b/zero_shot] 100/100, 1.6s per item, acc=0.760
+DONE -> llmlocal_A_gpt-oss-120b_zero_shot.parquet
