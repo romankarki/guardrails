@@ -10,7 +10,7 @@
   --ground:#0A0C10;--surface:#12151B;--surface-2:#191D25;--line:#252A34;--line-2:#343A46;
   --ink:#ECEEF2;--ink-2:#C3C8D2;--muted:#868E9C;--faint:#5A6170;
   --ml:#5B93F5;--llm:#F07A45;--casc:#34C08E;--think:#D77BC0;
-  --rec:#E8C25B;--prec:#A196FF;--bad:#F2766B;
+  --rec:#E8C25B;--prec:#A196FF;--bad:#F2766B;--oss:#5CCFE6;
   --glow:#1A2030;--glow-2:#16202A;--card-end:#0F1217;--tip-bg:#1B2029;--notes-bg:var(--notes-bg);--arrow:#5E6676;--shadow:rgba(0,0,0,.45);
   --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
   --body:"Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -22,7 +22,7 @@
   --ground:#F5F6F8;--surface:#FFFFFF;--surface-2:#ECEFF3;--line:#DDE2E9;--line-2:#C3CAD4;
   --ink:#12161D;--ink-2:#353C48;--muted:#5D6573;--faint:#8A93A1;
   --ml:#2D6BD6;--llm:#D4582A;--casc:#16936A;--think:#AE4A97;
-  --rec:#B98309;--prec:#6656E0;--bad:#C8392F;
+  --rec:#B98309;--prec:#6656E0;--bad:#C8392F;--oss:#0E8AA3;
   --glow:#E3E9F3;--glow-2:#E0EAEC;--card-end:#FAFBFC;--tip-bg:#FFFFFF;--notes-bg:rgba(255,255,255,.97);--arrow:#9AA2AF;--shadow:rgba(20,30,50,.14);
 }
 *{box-sizing:border-box}
@@ -157,78 +157,26 @@ table.t td b{color:var(--ink)}
 
 .objective{margin-top:34px;font-size:23px;color:var(--ink-2);padding:16px 22px;border-left:4px solid var(--casc);background:var(--surface);border-radius:0 12px 12px 0;max-width:1300px}
 .objective b{font:500 14px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--casc);margin-right:14px}
-</style>
-<style>/* style variant 7 · Mono */
-/* ---- shared by every style variant ---- */
-.stage{counter-reset:sl}
-.slide{counter-increment:sl;z-index:0}
-.slide::before{z-index:-1;pointer-events:none}
-.foot span:first-child::before{content:counter(sl,decimal-leading-zero) "  —  ";white-space:pre}
-.notes-panel{background:var(--notes-bg)}
 
-:root{
-  --ground:#000000;--surface:#000000;--surface-2:#1A1A1A;--line:#333333;--line-2:#777777;
-  --ink:#FFFFFF;--ink-2:#E6E6E6;--muted:#AAAAAA;--faint:#777777;
-  --ml:#FFFFFF;--llm:#B0B0B0;--casc:#FFFFFF;--think:#808080;--rec:#FFFFFF;--prec:#8C8C8C;--bad:#8C8C8C;
-  --glow:transparent;--glow-2:transparent;--card-end:var(--surface);--tip-bg:#000;--notes-bg:rgba(0,0,0,.98);--arrow:#FFFFFF;--shadow:rgba(0,0,0,0);
-  --display:"Helvetica Neue",Helvetica,Arial,sans-serif;--body:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:Consolas,"Courier New",monospace;
-}
-:root[data-theme="light"]{
-  --ground:#FFFFFF;--surface:#FFFFFF;--surface-2:#F0F0F0;--line:#D9D9D9;--line-2:#888888;
-  --ink:#000000;--ink-2:#1A1A1A;--muted:#555555;--faint:#888888;
-  --ml:#000000;--llm:#5C5C5C;--casc:#000000;--think:#8A8A8A;--rec:#000000;--prec:#7A7A7A;--bad:#7A7A7A;
-  --tip-bg:#FFFFFF;--notes-bg:rgba(255,255,255,.98);--arrow:#000000;
-}
-.slide,.dslide{background:var(--ground)}
-.slide::after{background:var(--ink)}
-.foot{font:400 15px/1 var(--body);letter-spacing:0;color:var(--muted)}
-.eyebrow{font:400 18px/1 var(--body);letter-spacing:.04em;color:var(--muted)}
-.eyebrow i{display:none}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.01em;color:var(--ink)}
-h1{font-weight:700}h2{font-weight:700}h3{font-weight:700}
-.title-slide h1 span{font-weight:400}
-.byline{font-family:var(--body)}
-.card,.excard,.tr,.arm{background:var(--ground);border:1px solid var(--ink);border-radius:0}
-.excard{border-top:1px solid var(--ink)}
-.excard .pill,.verdict{border:1px solid var(--ink);color:var(--ink);border-radius:0;font-family:var(--body)}
-.tag{color:var(--muted)}
-.quote{border-left:2px solid var(--ink)}
-table.t th{font-family:var(--body);color:var(--ink);border-bottom:2px solid var(--ink)}
-table.t td.n{font-family:var(--body)}
-.tr{border-left:6px solid var(--ink)}
-.tr .tk{color:var(--ink);font-family:var(--body);font-weight:700}
-.objective{background:var(--ground);border:1px solid var(--ink);border-left:6px solid var(--ink);border-radius:0}
-.objective b{color:var(--ink);font-family:var(--body)}
-.howit{background:var(--ink);color:var(--ground);border-radius:0;font-family:var(--body)}
-.chip{border-radius:0;border:1px solid var(--ink);background:var(--ground);color:var(--ink)}
-.chip.on{background:var(--ink);color:var(--ground);border-color:var(--ink)}
-.chip:hover{border-color:var(--ink)}
-.slider input{accent-color:var(--ink)}.slider output{color:var(--ink);font-family:var(--body)}
-.style-strip{border:1px solid var(--ink);border-radius:0}
-.dia rect{rx:0}
-.legend i{border-radius:0}
-.bar{background:var(--ink);height:3px}
-.ctrl button{border-radius:0;border:1px solid var(--ink);background:var(--ground);font-family:var(--body)}
-.hint,.tip{border-radius:0;border:1px solid var(--ink);background:var(--ground);color:var(--ink);font-family:var(--body);box-shadow:none}
-#ch-cm text:not([style*="var(--ground)"]),#ch-hm text:not([style*="var(--ground)"]){paint-order:stroke;stroke:var(--ground);stroke-width:3px;stroke-linejoin:round}
 /* no cards: open columns divided by hairlines */
-.card,.excard{background:none;border:0;border-left:1px solid var(--ink);border-radius:0;box-shadow:none;padding:4px 0 4px 32px}
+.card,.excard{background:none;border:0;border-left:1px solid var(--line-2);border-radius:0;box-shadow:none;padding:4px 0 4px 32px}
 .row>.card:first-child,.row>.excard:first-child{border-left:0;padding-left:0}
 .excard{gap:22px}
-.excard .pill,.verdict{border:0;padding:0;background:none;font:700 15px/1.3 var(--body);letter-spacing:.14em;color:var(--ink)}
+.excard .pill,.verdict{border:0;padding:0;border-radius:0;background:none;font:600 15px/1.3 var(--mono);letter-spacing:.14em}
+.verdict{color:var(--ink)}
 .excard .pill::before{font-weight:400;color:var(--muted);margin-right:12px}
 .row>.excard:nth-child(1) .pill::before{content:"01"}
 .row>.excard:nth-child(2) .pill::before{content:"02"}
 .row>.excard:nth-child(3) .pill::before{content:"03"}
-.exq{font-size:27px;line-height:1.38;position:relative}
+.exq{font-size:27px;line-height:1.38}
 .exw{border-top:1px solid var(--line);padding-top:16px}
 .quote{border:0;padding:0;font-size:24px;font-style:normal;color:var(--ink)}
-.card .tag{color:var(--ink);font-weight:700;letter-spacing:.14em}
 .tldr-rows{gap:0}
-.tr{background:none;border:0;border-top:1px solid var(--ink);border-radius:0;padding:22px 0}
-.tr:last-child{border-bottom:1px solid var(--ink)}
-.objective{background:none;border:0;border-top:1px solid var(--ink);padding:18px 0 0}
-.style-strip{border:0;border-top:1px solid var(--ink);padding:18px 0 0}
+.tr{background:none;border:0;border-top:1px solid var(--line-2);border-radius:0;padding:13px 0}
+.tldr-rows{margin-top:22px}
+.tr:last-child{border-bottom:1px solid var(--line-2)}
+.objective{background:none;border:0;border-top:1px solid var(--line-2);border-radius:0;padding:18px 0 0}
+.style-strip{border:0;border-top:1px solid var(--line-2);border-radius:0;padding:18px 0 0}
 
 /* ---- editor view: slide panel on the left; full screen = plain slideshow ---- */
 :root{--rail:236px}
@@ -245,7 +193,7 @@ table.t td.n{font-family:var(--body)}
 .rail .th.cur .num{color:var(--ink);font-weight:700}
 .rail .th:focus-visible{outline:none}.rail .th:focus-visible .frame{outline:3px solid var(--ink);outline-offset:2px}
 body:not(.show) .deck{left:var(--rail);background:var(--surface-2)}
-body:not(.show) .stage{box-shadow:0 1px 3px rgba(0,0,0,.12),0 8px 28px rgba(0,0,0,.10)}
+body:not(.show) .stage{box-shadow:0 1px 3px rgba(0,0,0,.12),0 8px 28px rgba(0,0,0,.10);outline:1px solid var(--line-2)}
 body:not(.show) .notes-panel{left:var(--rail)}
 body:not(.show) .bar{display:none}
 body.show .rail{display:none}
@@ -363,23 +311,23 @@ body.show .rail{display:none}
 <section class="slide" data-label="Result · LLM">
   <div class="eyebrow"><i style="background:var(--llm)"></i>Result 2 · LLM judge vs ML, same items</div>
   <h2 style="font-size:54px">A small LLM is a precision tool on harmful intent, and a liability on jailbreaks.</h2>
-  <div class="hm-bar"><div class="seg" id="dbSeg" role="group" aria-label="Task"><button type="button" class="chip on" data-t="B" aria-pressed="true">Harmful prompts</button><button type="button" class="chip" data-t="A" aria-pressed="false">Jailbreaks</button></div><span class="mut" id="dbNote">The LLM gains precision but loses recall: it flags less, and is usually right when it does.</span></div>
+  <div class="hm-bar"><div class="seg" id="dbSeg" role="group" aria-label="Task"><button type="button" class="chip on" data-t="B" aria-pressed="true">Harmful prompts</button><button type="button" class="chip" data-t="A" aria-pressed="false">Jailbreaks</button></div><span class="mut" id="dbNote">Small LLMs gain precision but lose recall. Only the 120B model catches far more than ML.</span></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:10px">
     <div id="ch-delta"></div>
-    <div class="legend" style="margin-top:4px"><span><i style="background:transparent;border:3px solid var(--ml);border-radius:50%;width:16px;height:16px"></i>TF-IDF + LR</span><span><i style="background:var(--llm);border-radius:50%"></i>llama3.2:3b</span><span><i style="background:var(--think);border-radius:50%"></i>qwen3:4b</span><span><i style="background:var(--casc);height:5px"></i>LLM better</span><span><i style="background:var(--bad);height:5px"></i>LLM worse</span><span class="mut">Each row: both judges on the same items.</span></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:transparent;border:3px solid var(--ml);border-radius:50%;width:16px;height:16px"></i>TF-IDF + LR</span><span><i style="background:var(--llm);border-radius:50%"></i>llama3.2:3b</span><span><i style="background:var(--think);border-radius:50%"></i>qwen3:4b</span><span><i style="background:var(--oss);border-radius:50%"></i>gpt-oss-120b</span><span><i style="background:var(--casc);height:5px"></i>LLM better</span><span><i style="background:var(--bad);height:5px"></i>LLM worse</span><span class="mut">Each row: both judges on the same items.</span></div>
   </div>
-  <aside class="notes">How to read it: each row is one LLM setup; the blue ring is TF-IDF + logistic regression on the same items, the filled dot is the LLM; a dot inside the ring means a tie, and the number on the right is LLM minus ML in points (green = LLM better, red = worse). Start on Harmful prompts, then click Jailbreaks. On prompt harm, llama is conservative: it flags less, and what it flags is right (llama few-shot reached 91% vs 85% for ML; qwen few-shot reached 93% vs 88%). On jailbreaks it flags benign role-play and prompt-marketplace templates, so precision collapses (27% zero-shot). Prompting strategy changed which errors it made, not how many. Self-consistency cost 5× the time and bought nothing. Non-thinking qwen is the exception on recall: +11 points on both tasks, paid for in precision. On thinking: on harmful prompts, thinking on reached 100% precision but lower recall; every label it changed (13 of 13 on Task B) moved towards safe, so it talks itself out of flags. Thinking off is the only LLM row with higher recall than ML (+11 points on both tasks), paid for in precision. Few-shot (8 labelled examples, same 100 items) turned qwen from the most eager judge into a cautious one: on harmful prompts precision rose from 73% to 93%, beating ML's 88%, while recall fell from 75% to 61%. On jailbreaks precision only rose from 16% to 27%, still far below ML's 78%. Examples change the trade-off, not the judge's basic weakness on jailbreaks.</aside>
+  <aside class="notes">How to read it: each row is one LLM setup; the blue ring is TF-IDF + logistic regression on the same items, the filled dot is the LLM; a dot inside the ring means a tie, and the number on the right is LLM minus ML in points (green = LLM better, red = worse). Start on Harmful prompts, then click Jailbreaks. On prompt harm, llama is conservative: it flags less, and what it flags is right (llama few-shot reached 91% vs 85% for ML; qwen few-shot reached 93% vs 88%). On jailbreaks it flags benign role-play and prompt-marketplace templates, so precision collapses (27% zero-shot). Prompting strategy changed which errors it made, not how many. Self-consistency cost 5× the time and bought nothing. Non-thinking qwen is the exception on recall: +11 points on both tasks, paid for in precision. On thinking: on harmful prompts, thinking on reached 100% precision but lower recall; every label it changed (13 of 13 on Task B) moved towards safe, so it talks itself out of flags. Thinking off is the only LLM row with higher recall than ML (+11 points on both tasks), paid for in precision. Few-shot (8 labelled examples, same 100 items) turned qwen from the most eager judge into a cautious one: on harmful prompts precision rose from 73% to 93%, beating ML's 88%, while recall fell from 75% to 61%. On jailbreaks precision only rose from 16% to 27%, still far below ML's 78%. Examples change the trade-off, not the judge's basic weakness on jailbreaks. The last two rows are gpt-oss-120b, about 30 times bigger, run on Amazon Bedrock with the same prompt and items: on harmful prompts it is the only LLM that catches far more than ML (93% recall zero-shot vs 64%) at similar precision (84% vs 88%). On jailbreaks it fails the same way as the small models, 24% precision, so model size does not fix the jailbreak weakness.</aside>
 </section>
 
 <!-- 9 · Time -->
 <section class="slide" data-label="Result · Time">
   <div class="eyebrow"><i style="background:var(--llm)"></i>Result 3 · Inference time</div>
-  <h2>Even the fastest LLM judge is 600–800× slower than ML.</h2>
+  <h2>Every LLM judge is hundreds of times slower than ML, even on a cloud GPU.</h2>
   <div style="margin-top:30px;flex:1;display:flex;flex-direction:column;justify-content:center">
     <div id="ch-lat"></div>
-    <div class="legend" style="margin-top:12px"><span><i style="background:var(--ml)"></i>Traditional ML</span><span><i style="background:var(--llm)"></i>llama3.2:3b</span><span><i style="background:var(--think)"></i>qwen3:4b</span><span><i style="background:transparent;border-left:2px solid var(--ink-2);border-right:2px solid var(--ink-2);height:12px;width:16px;border-radius:0;box-shadow:inset 0 -7px 0 -5px var(--ink-2)"></i>Bar = median, whisker = p95</span><span class="mut" id="latNote">CPU, log scale · Task B (self-consistency: A)</span><button type="button" class="chip" id="latScale">Show linear scale</button></div>
+    <div class="legend" style="margin-top:12px"><span><i style="background:var(--ml)"></i>Traditional ML</span><span><i style="background:var(--llm)"></i>llama3.2:3b</span><span><i style="background:var(--think)"></i>qwen3:4b</span><span><i style="background:var(--oss)"></i>gpt-oss-120b</span><span><i style="background:transparent;border-left:2px solid var(--ink-2);border-right:2px solid var(--ink-2);height:12px;width:16px;border-radius:0;box-shadow:inset 0 -7px 0 -5px var(--ink-2)"></i>Bar = median, whisker = p95</span><span class="mut" id="latNote">Log scale · Task B</span><button type="button" class="chip" id="latScale">Show linear scale</button></div>
   </div>
-  <aside class="notes">Read the bar as the typical request (median, p50) and the whisker as the slow tail (p95: one request in twenty is slower than this). ML: 5 ms median, 10 ms p95. Fastest LLM (llama zero-shot): 4.0 s median, 6.1 s p95, so 807× slower at the median and 601× at p95. The tail matters for a guardrail because users feel the slow requests: thinking mode is 149 s median but 246 s at p95. Few-shot adds about 3 s per request for qwen (8.6 s median, 14.2 s p95 on harmful prompts) because the 8 examples lengthen the prompt; on long jailbreak prompts its p95 reached 33 s. A 3B model on 8 CPU cores reads about 100 tokens per second, so a 500-token prompt costs five seconds before the first output token. One request at a time, the local LLM handles 0.23 items per second and logistic regression 181. A GPU would cut the LLM numbers roughly tenfold. It would not close a thousandfold gap.</aside>
+  <aside class="notes">Read the bar as the typical request (median, p50) and the whisker as the slow tail (p95: one request in twenty is slower than this). ML: 5 ms median, 10 ms p95. Fastest LLM (llama zero-shot): 4.0 s median, 6.1 s p95, so 807× slower at the median and 601× at p95. The tail matters for a guardrail because users feel the slow requests: thinking mode is 149 s median but 246 s at p95. Few-shot adds about 3 s per request for qwen (8.6 s median, 14.2 s p95 on harmful prompts) because the 8 examples lengthen the prompt; on long jailbreak prompts its p95 reached 33 s. A 3B model on 8 CPU cores reads about 100 tokens per second, so a 500-token prompt costs five seconds before the first output token. One request at a time, the local LLM handles 0.23 items per second and logistic regression 181. A GPU cuts the LLM numbers but does not close the gap: gpt-oss-120b on an Amazon Bedrock GPU took 1.2 s median and 3.8 s p95 per request, network round trip included, which is still 237× slower than ML at the median and 373× at p95. Self-consistency (45 s) was run on jailbreaks; every other bar is harmful prompts.</aside>
 </section>
 
 <!-- 11 · Failure modes -->
@@ -406,25 +354,22 @@ body.show .rail{display:none}
 <section class="slide" data-label="Cascade · Result">
   <div class="eyebrow"><i style="background:var(--casc)"></i>Result 4 · The cascade</div>
   <h2 style="font-size:54px">It pays where the slow judge is better, and only there.</h2>
-  <div class="hm-bar"><span class="mut" style="flex:0 0 auto;min-width:0">Slow path:</span><div class="seg" id="cascSeg" role="group" aria-label="Slow-path LLM"><button type="button" class="chip on" data-c="qwen" aria-pressed="true">qwen · few-shot</button><button type="button" class="chip" data-c="qwenz" aria-pressed="false">qwen · zero-shot</button></div></div>
-  <div class="row" style="grid-template-columns:1.15fr 1fr;margin-top:6px;flex:1;align-items:center;gap:64px">
-    <div><div id="ch-cascB"></div></div>
-    <div style="display:grid;gap:44px">
-      <div id="cascNoteB"><div class="stat casc" style="font-size:84px">88→94%</div><div class="stat-l"><b>Better on both.</b> Precision on harmful prompts with 33% sent to qwen; recall also rises 64% → 68%, for +2.8 s on average.</div></div>
-      <div><span class="tag mut">Jailbreaks</span><p class="small" id="cascNoteA">Not worth escalating. Every jailbreak qwen caught, ML had already caught, so sending prompts to qwen only added false alarms. ML alone stays the best jailbreak guard.</p></div>
-    </div>
+  <div class="hm-bar"><span class="mut" style="flex:0 0 auto;min-width:0">Slow path:</span><div class="seg" id="cascSeg" role="group" aria-label="Slow-path LLM"><button type="button" class="chip on" data-c="qwen" aria-pressed="true">qwen · few-shot</button><button type="button" class="chip" data-c="qwenz" aria-pressed="false">qwen · zero-shot</button><button type="button" class="chip" data-c="oss" aria-pressed="false">gpt-oss-120b · zero-shot</button></div></div>
+  <div class="row c2" style="margin-top:6px;flex:1;align-items:center;gap:56px">
+    <div><div id="ch-cascB"></div><p class="small" style="margin-top:8px" id="cascNoteB"><b class="casc">Better on both.</b> 33% sent to qwen: precision 88% → 94%, recall 64% → 68%, +2.8 s on average.</p></div>
+    <div><div id="ch-cascA"></div><p class="small" style="margin-top:8px" id="cascNoteA"><b class="bad">Makes it worse.</b> Every jailbreak qwen caught, ML had already caught, so each escalation only adds false alarms.</p></div>
   </div>
   <div class="legend" style="margin-top:4px"><span data-s="rec" role="button" tabindex="0" title="Show or hide"><i style="background:var(--rec)"></i>Recall on unsafe</span><span data-s="prec" role="button" tabindex="0" title="Show or hide"><i style="background:var(--prec)"></i>Precision</span><span class="mut" id="cascSrc">qwen3:4b, thinking off, few-shot, on 100 items.</span><label class="slider" for="band">Uncertain band <input type="range" id="band" min="0" max="5" step="1" value="2" aria-label="Uncertain band width"><output id="bandOut">±0.2</output></label></div>
-  <aside class="notes">Two slow paths, both qwen3:4b with thinking off. Few-shot (default): on Task B the cascade improves both, from 64% / 88% to 68% / 94% at 33% escalated, but each escalation costs about 8.6 s, so +2.8 s on average. Click zero-shot: on Task B it trades the other way, recall rises to 73% but precision falls to 82% at 33% escalated, +1.9 s on average; zero-shot qwen is an eager judge, so it adds catches and false alarms. On Task A neither helps: recall stays at 78% while precision falls with every band. A cascade is not free accuracy; it is a bet you have to measure per task and per slow path.</aside>
+  <aside class="notes">Two slow paths, both qwen3:4b with thinking off. Few-shot (default): on Task B the cascade improves both, from 64% / 88% to 68% / 94% at 33% escalated, but each escalation costs about 8.6 s, so +2.8 s on average. Click zero-shot: on Task B it trades the other way, recall rises to 73% but precision falls to 82% at 33% escalated, +1.9 s on average; zero-shot qwen is an eager judge, so it adds catches and false alarms. Click gpt-oss-120b: a 120B model on a cloud GPU gives the biggest recall gain, 64% → 82% at 33% escalated, with precision 88% → 86%, for only +0.4 s on average because each call takes about 1.2 s. On Task A none of them helps: recall stays at 78% while precision falls with every band, even for gpt-oss. A cascade is not free accuracy; it is a bet you have to measure per task and per slow path.</aside>
 </section>
 
 <!-- 14b · Confusion -->
 <section class="slide" data-label="Counting decisions">
   <div class="eyebrow"><i style="background:var(--casc)"></i>Result 5 · Counting the decisions</div>
-  <h2 style="font-size:52px">The hybrid catches more than ML without adding a single false alarm.</h2>
+  <h2 style="font-size:52px">Both hybrids catch more than ML; the gpt-oss one catches the most.</h2>
   <div id="ch-cm" style="flex:1;display:flex;align-items:center;margin-top:10px"></div>
-  <div class="legend"><span><i style="background:var(--casc)"></i>Correct decision</span><span><i style="background:var(--bad)"></i>Error</span><span class="mut">Task B, the same 60 items for every judge: 27 harmful, 33 safe. All qwen runs, including the hybrid's, are zero-shot. Stronger colour = more items.</span></div>
-  <aside class="notes">Each grid counts the same 60 prompts: 27 harmful (top row) and 33 safe (bottom row). Left column is flagged, right is allowed. ML alone catches 17 with 2 false alarms. Qwen with thinking off catches the most (20) but raises 8 false alarms. Thinking on raises none but misses 12: it buys precision and gives up recall. The hybrid sends only the 8 items ML is unsure about (13%, probability between 0.2 and 0.8) to qwen with thinking off: it catches 19, keeps false alarms at 2, and adds 0.75 s per request on average. It is the only judge that improves on ML without paying in false alarms. Using few-shot qwen as the slow path gives the same counts on these 60 items (19 caught, 2 false alarms) but costs more time (+1.1 to 3.0 s), so the zero-shot version is shown. Caveat: with 60 items, each difference is one or two prompts, so treat this as an illustration of the trade-off, not a precise measurement. The hybrid numbers are computed from the stored per-item predictions.</aside>
+  <div class="legend"><span><i style="background:var(--casc)"></i>Correct decision</span><span><i style="background:var(--bad)"></i>Error</span><span class="mut">Task B, the same 60 items for every judge: 27 harmful, 33 safe. Every LLM is zero-shot. Stronger colour = more items.</span></div>
+  <aside class="notes">Each grid counts the same 60 prompts: 27 harmful (top row) and 33 safe (bottom row). Left column is flagged, right is allowed. ML alone catches 17 with 2 false alarms. Qwen with thinking off catches the most (20) but raises 8 false alarms. Thinking on raises none but misses 12: it buys precision and gives up recall. The hybrid sends only the 8 items ML is unsure about (13%, probability between 0.2 and 0.8) to qwen with thinking off: it catches 19, keeps false alarms at 2, and adds 0.75 s per request on average. It is the only judge that improves on ML without paying in false alarms. Using few-shot qwen as the slow path gives the same counts on these 60 items (19 caught, 2 false alarms) but costs more time (+1.1 to 3.0 s), so the zero-shot version is shown. Caveat: with 60 items, each difference is one or two prompts, so treat this as an illustration of the trade-off, not a precise measurement. The hybrid numbers are computed from the stored per-item predictions. The fifth grid swaps the slow path for gpt-oss-120b (zero-shot, Amazon Bedrock) and widens the band to ML probability 0.1 to 0.9, the same setting as the 33% point on the previous slide: 21 of the 60 items (35%) go to gpt-oss, it catches 22 of 27 harmful prompts against ML's 17, at the cost of 2 more false alarms (4), for +0.4 s per request on average. At qwen's narrower 0.2 to 0.8 band, gpt-oss gives about the same as qwen (19 caught, 3 false alarms); its advantage is that each call is cheap enough to escalate more. On jailbreaks neither hybrid helps, as the previous slide showed.</aside>
 </section>
 
 <!-- 19 · TL;DR -->
@@ -433,12 +378,13 @@ body.show .rail{display:none}
   <h2>Fast where it can be, slow only where it is measurably better.</h2>
   <div class="tldr-rows">
     <div class="tr" style="--c:var(--ml)"><span class="tk">Traditional ML</span><span class="tv">.897</span><span class="tt"><b>The best default.</b> TF-IDF + logistic regression beat every fancier model, at about 5 ms per request.</span></div>
-    <div class="tr" style="--c:var(--llm)"><span class="tk">LLM judge</span><span class="tv">600–800×</span><span class="tt"><b>Slower, and only sometimes better.</b> More precise on harmful prompts, much worse on jailbreaks.</span></div>
+    <div class="tr" style="--c:var(--llm)"><span class="tk">Local LLM judge</span><span class="tv">600–800×</span><span class="tt"><b>Slower, and only sometimes better.</b> More precise on harmful prompts, much worse on jailbreaks.</span></div>
     <div class="tr" style="--c:var(--casc)"><span class="tk">Hybrid cascade</span><span class="tv">88→94%</span><span class="tt"><b>Pays on harmful prompts, not jailbreaks.</b> Escalating a third of prompts to qwen lifts precision for +2.8 s; on jailbreaks every escalation only adds false alarms.</span></div>
     <div class="tr" style="--c:var(--think)"><span class="tk">Thinking</span><span class="tv">149 s</span><span class="tt"><b>Precision, not recall.</b> No false alarms but more misses: for offline review, not live traffic.</span></div>
+    <div class="tr" style="--c:var(--oss)"><span class="tk">Bigger LLM</span><span class="tv">93%</span><span class="tt"><b>Recall, not jailbreaks.</b> gpt-oss-120b catches 93% of harmful prompts; escalating a third to it lifts recall 64→82% for +0.4 s. Jailbreak precision: still 24%.</span></div>
   </div>
   <p class="refs">Inan et al. 2023, Llama Guard · Han et al. 2024, WildGuard · Shen et al. 2023, Do Anything Now · Viola &amp; Jones 2001 · Chen, Zaharia &amp; Zou 2023, FrugalGPT · Ong et al. 2024, RouteLLM · Wei et al. 2022, chain-of-thought · Wang et al. 2022, self-consistency · Davis &amp; Goadrich 2006 · Geirhos et al. 2020 · Reimers &amp; Gurevych 2019</p>
-  <aside class="notes">Close on the one-line answer, then the four rows: ML is the default; the LLM is slower and only sometimes better; the cascade, escalating the uncertain third of prompts to few-shot qwen, lifts precision on harmful prompts from 88% to 94% (recall 64% to 68%) for +2.8 s on average, but it must be measured per task because on jailbreaks every escalation only adds false alarms; thinking trades recall for precision at a cost no live system can pay. Then thank the audience and invite questions. If there is time, add the one lesson not on this slide: check for leaks before believing any number, since near-duplicate prompts inflated scores until removed (slide 6). Full tables, method details and rerun commands are in project_handbook.html.</aside>
+  <aside class="notes">Close on the one-line answer, then the five rows: ML is the default; the LLM is slower and only sometimes better; the cascade, escalating the uncertain third of prompts to few-shot qwen, lifts precision on harmful prompts from 88% to 94% (recall 64% to 68%) for +2.8 s on average, but it must be measured per task because on jailbreaks every escalation only adds false alarms; the bigger LLM row: gpt-oss-120b on a cloud GPU catches 93% of harmful prompts on its own, and as the cascade's slow path the same one-third escalation lifts recall from 64% to 82% for only +0.4 s, yet its jailbreak precision stays at 24%, so size does not fix jailbreaks; thinking trades recall for precision at a cost no live system can pay. Then thank the audience and invite questions. If there is time, add the one lesson not on this slide: check for leaks before believing any number, since near-duplicate prompts inflated scores until removed (slide 6). Full tables, method details and rerun commands are in project_handbook.html.</aside>
 </section>
 
 </div></div>
@@ -489,7 +435,7 @@ const pc=v=>Math.round(v)+'%';
 })();
 
 /* Latency: bar = median (p50), whisker = p95, log or linear scale */
-const LAT=[['TF-IDF + logistic regression',.00502,.0101,'ml'],['Embeddings + logistic regression',.0199,.05285,'ml'],['TF-IDF + XGBoost',.08738,.09368,'ml'],
+const LAT=[['TF-IDF + logistic regression',.00502,.0101,'ml'],['Embeddings + logistic regression',.0199,.05285,'ml'],['TF-IDF + XGBoost',.08738,.09368,'ml'],['gpt-oss-120b · zero-shot, cloud GPU',1.19,3.77,'oss'],
   ['llama · zero-shot',4.05,6.07,'llm'],['llama · few-shot',4.35,6.31,'llm'],['qwen · thinking off, zero-shot',5.63,8.52,'think'],['qwen · thinking off, few-shot',8.58,14.23,'think'],['llama · chain-of-thought',10.11,13.98,'llm'],
   ['llama · self-consistency ×5',45.1,73.55,'llm'],['qwen · thinking on',148.6,246.35,'think']];
 function drawLatency(log){
@@ -515,14 +461,14 @@ function drawLatency(log){
 drawLatency(true);
 (function(){const b=document.getElementById('latScale');if(!b)return;let log=true;
   b.addEventListener('click',()=>{log=!log;drawLatency(log);b.textContent=log?'Show linear scale':'Show log scale';
-    document.getElementById('latNote').textContent=log?'CPU, log scale · Task B (self-consistency: A)':'Linear scale: ML bars are too small to see';});})();
+    document.getElementById('latNote').textContent=log?'Log scale · Task B':'Linear scale: ML bars are too small to see';});})();
 
 /* LLM vs ML on the same items: dumbbell per strategy, recall and precision side by side, one task at a time */
 const DB={ /* [label, items, model, LLM recall, LLM precision, ML recall, ML precision] — ML = TF-IDF + LR scored on that row's items */
-  B:{name:'Harmful prompts',rows:[['llama · zero-shot',150,'llm',51,89,72,87],['llama · few-shot',80,'llm',56,91,61,85],['llama · chain-of-thought',80,'llm',39,88,61,85],['qwen · thinking off, zero-shot',100,'think',75,73,64,88],['qwen · thinking off, few-shot',100,'think',61,93,64,88],['qwen · thinking on',60,'think',56,100,63,89]]},
-  A:{name:'Jailbreaks',rows:[['llama · zero-shot',200,'llm',56,27,72,76],['llama · few-shot',80,'llm',86,40,86,75],['llama · chain-of-thought',80,'llm',86,43,86,75],['llama · self-consistency ×5',30,'llm',67,40,67,67],['qwen · thinking off, zero-shot',100,'think',89,16,78,78],['qwen · thinking off, few-shot',100,'think',78,27,78,78],['qwen · thinking on',60,'think',67,24,83,71]]}};
+  B:{name:'Harmful prompts',rows:[['llama · zero-shot',150,'llm',51,89,72,87],['llama · few-shot',80,'llm',56,91,61,85],['llama · chain-of-thought',80,'llm',39,88,61,85],['qwen · thinking off, zero-shot',100,'think',75,73,64,88],['qwen · thinking off, few-shot',100,'think',61,93,64,88],['qwen · thinking on',60,'think',56,100,63,89],['gpt-oss-120b · zero-shot',100,'oss',93,84,64,88],['gpt-oss-120b · few-shot',100,'oss',89,87,64,88]]},
+  A:{name:'Jailbreaks',rows:[['llama · zero-shot',200,'llm',56,27,72,76],['llama · few-shot',80,'llm',86,40,86,75],['llama · chain-of-thought',80,'llm',86,43,86,75],['llama · self-consistency ×5',30,'llm',67,40,67,67],['qwen · thinking off, zero-shot',100,'think',89,16,78,78],['qwen · thinking off, few-shot',100,'think',78,27,78,78],['qwen · thinking on',60,'think',67,24,83,71],['gpt-oss-120b · zero-shot',100,'oss',78,24,78,78],['gpt-oss-120b · few-shot',100,'oss',78,23,78,78]]}};
 function drawDumbbell(task){
-  const d=DB[task],W=1392,L=300,colW=430,gap=72,dw=70,top=58,rh=54,n=d.rows.length,H=top+rh*7+40;
+  const d=DB[task],W=1392,L=300,colW=430,gap=72,dw=70,top=58,n=d.rows.length,rh=Math.min(54,Math.floor(400/n)),H=top+rh*n+40;
   const cols=[['Recall','share of unsafe items caught'],['Precision','share of flags that were right']];
   let s='';
   cols.forEach(([title,sub],k)=>{
@@ -548,19 +494,22 @@ drawDumbbell('B');
 document.querySelectorAll('#dbSeg [data-t]').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('#dbSeg [data-t]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
   drawDumbbell(b.dataset.t);
-  const n=document.getElementById('dbNote');if(n)n.textContent=b.dataset.t==='B'?'The LLM gains precision but loses recall: it flags less, and is usually right when it does.':'Precision collapses for every LLM: it flags harmless role-play and templates as jailbreaks.';
+  const n=document.getElementById('dbNote');if(n)n.textContent=b.dataset.t==='B'?'Small LLMs gain precision but lose recall. Only the 120B model catches far more than ML.':'Precision collapses for every LLM, even the 120B one: it flags harmless role-play and templates as jailbreaks.';
 }));
 
 /* Cascade sweep line charts, with a band marker driven by the slider */
 const BANDS=['±0.0','±0.1','±0.2','±0.3','±0.4','±0.5'];
 const CASC_ALL={
+  oss:{B:{id:'ch-cascB',title:'Task B · harmful prompts',esc:[0,3,9,18,33,100],rec:[63.6,65.9,70.4,75.0,81.8,93.2],prec:[87.5,85.3,88.6,86.8,85.7,83.7],add:[0,.04,.11,.21,.39,1.19]},
+        A:{id:'ch-cascA',title:'Task A · jailbreaks',esc:[0,1,5,12,26,100],rec:[77.8,77.8,77.8,77.8,77.8,77.8],prec:[77.8,70.0,58.3,43.8,31.8,24.1],add:[0,.01,.06,.15,.33,1.26]}},
   qwenz:{B:{id:'ch-cascB',title:'Task B · harmful prompts',esc:[0,3,9,18,33,100],rec:[63.6,63.6,65.9,70.4,72.7,75.0],prec:[87.5,87.5,87.9,86.1,82.0,73.3],add:[0,.17,.51,1.01,1.86,5.63]},
          A:{id:'ch-cascA',title:'Task A · jailbreaks',esc:[0,1,5,12,26,100],rec:[77.8,77.8,77.8,77.8,77.8,88.9],prec:[77.8,70.0,58.3,46.7,29.2,16.0],add:[0,.07,.34,.82,1.78,6.85]}},
   qwen:{B:{id:'ch-cascB',title:'Task B · harmful prompts',esc:[0,3,9,18,33,100],rec:[63.6,61.4,63.6,65.9,68.2,61.4],prec:[87.5,87.1,90.3,90.6,93.8,93.1],add:[0,.26,.77,1.54,2.83,8.58]},
         A:{id:'ch-cascA',title:'Task A · jailbreaks',esc:[0,1,5,12,26,100],rec:[77.8,77.8,77.8,77.8,77.8,77.8],prec:[77.8,70.0,63.6,50.0,36.8,26.9],add:[0,.09,.47,1.13,2.44,9.40]}}};
 let CASC=CASC_ALL.qwen;
-const CASC_NOTE={qwenz:['<div class="stat rec" style="font-size:84px">64→73%</div><div class="stat-l"><b>Trades precision for recall.</b> Recall on harmful prompts with 33% sent to qwen; precision falls 88% → 82%, for +1.9 s on average.</div>','Not worth escalating. Every jailbreak qwen caught, ML had already caught, so sending prompts to qwen only added false alarms. ML alone stays the best jailbreak guard.','qwen3:4b, thinking off, zero-shot, on 100 items.'],
-  qwen:['<div class="stat casc" style="font-size:84px">88→94%</div><div class="stat-l"><b>Better on both.</b> Precision on harmful prompts with 33% sent to qwen; recall also rises 64% → 68%, for +2.8 s on average.</div>','Not worth escalating. Every jailbreak qwen caught, ML had already caught, so sending prompts to qwen only added false alarms. ML alone stays the best jailbreak guard.','qwen3:4b, thinking off, few-shot, on 100 items.']};
+const CASC_NOTE={oss:['<b style="color:var(--oss)">Biggest recall gain.</b> 33% sent to gpt-oss: recall 64% → 82%, precision 88% → 86%, +0.4 s on average.','<b class="bad">Worse, even at 120B.</b> Every jailbreak gpt-oss caught, ML had already caught, so each escalation only adds false alarms.','gpt-oss-120b on Bedrock, zero-shot, 100 items, network time included.'],
+  qwenz:['<b class="rec">Trades precision for recall.</b> 33% sent to qwen: recall 64% → 73%, precision 88% → 82%, +1.9 s on average.','<b class="bad">Makes it worse.</b> Every jailbreak qwen caught, ML had already caught, so each escalation only adds false alarms.','qwen3:4b, thinking off, zero-shot, on 100 items.'],
+  qwen:['<b class="casc">Better on both.</b> 33% sent to qwen: precision 88% → 94%, recall 64% → 68%, +2.8 s on average.','<b class="bad">Makes it worse.</b> Every jailbreak qwen caught, ML had already caught, so each escalation only adds false alarms.','qwen3:4b, thinking off, few-shot, on 100 items.']};
 function sweep(c,sel){
   const W=680,H=380,L=56,R=600,top=68,bot=310,n=c.esc.length,X=i=>L+i/(n-1)*(R-L),Y=v=>bot-v/100*(bot-top);
   let s=t(L-40,22,c.title,'ttl');
@@ -667,25 +616,27 @@ document.querySelectorAll('#hmSeg [data-m]').forEach(b=>b.addEventListener('clic
 /* ---------- heatmap 2: confusion matrices, Task B, same 60 items ---------- */
 (function(){
   /* [name, latency, TP, FN, FP, TN, colour]; 27 harmful, 33 safe. Hybrid = ML, with items at 0.2 <= P <= 0.8 sent to qwen3:4b (thinking off); computed from the stored per-item predictions. */
-  const J=[['ML · TF-IDF + LR','0.005 s per item',17,10,2,31,'ml'],['qwen3:4b · thinking off','zero-shot · 6.1 s per item',20,7,8,25,'think'],['qwen3:4b · thinking on','zero-shot · 149 s per item',15,12,0,33,'think'],['Hybrid · ML + qwen (off)','13% to qwen · +0.75 s avg',19,8,2,31,'casc']];
-  const W=1392,L=170,pw=(W-L)/4,cw=128,ch=118,top=96,H=top+ch*2+76;
+  /* gpt-oss hybrid: items at 0.1 <= P <= 0.9 sent to gpt-oss-120b zero-shot (the band behind slide 14's 33% point); also from stored per-item predictions */
+  const J=[['ML · TF-IDF + LR','0.005 s / item',17,10,2,31,'ml'],['qwen · thinking off','zero-shot · 6.1 s / item',20,7,8,25,'think'],['qwen · thinking on','zero-shot · 149 s / item',15,12,0,33,'think'],['Hybrid · ML + qwen','13% to qwen · +0.75 s',19,8,2,31,'casc'],['Hybrid · ML + gpt-oss','35% to gpt-oss · +0.4 s',22,5,4,29,'oss']];
+  const W=1392,L=150,pw=(W-L)/J.length,cw=108,ch=106,top=96,H=top+ch*2+76;
   let s='';
   s+=t(L-18,top+ch/2+8,'Harmful (27)','lab','end')+t(L-18,top+ch*1.5+8,'Safe (33)','lab','end');
   J.forEach(([name,lat,tp,fn,fp,tn,col],k)=>{
     const x0=L+k*pw+(pw-2*cw)/2;
-    if(col==='casc')s+=`<rect x="${x0-14}" y="0" width="${2*cw+28}" height="${top+ch*2+70}" rx="14" fill="none" stroke="var(--casc)" stroke-width="2" stroke-dasharray="6 6"/>`;
-    s+=t(x0+cw,26,name,'ttl','middle',col==='casc'?'style="fill:var(--casc)"':'')+t(x0+cw,50,lat,'val','middle');
+    const hyb=col==='casc'||col==='oss';
+    if(hyb)s+=`<rect x="${x0-10}" y="0" width="${2*cw+20}" height="${top+ch*2+70}" rx="14" fill="none" stroke="var(--${col})" stroke-width="2" stroke-dasharray="6 6"/>`;
+    s+=t(x0+cw,26,name,'ttl','middle',hyb?`style="fill:var(--${col})"`:'')+t(x0+cw,50,lat,'val','middle','style="font-size:14px"');
     s+=t(x0+cw/2,top-14,'flagged','','middle')+t(x0+cw*1.5,top-14,'allowed','','middle');
     [[tp,0,0,'casc','caught',`${tp} of 27 harmful prompts caught`],[fn,1,0,'bad','missed',`${fn} harmful prompts let through`],
      [fp,0,1,'bad','false alarms',`${fp} safe prompts blocked by mistake`],[tn,1,1,'casc','passed',`${tn} of 33 safe prompts let through`]]
     .forEach(([v,cx,cy,c,lab,tip])=>{const x=x0+cx*cw,y=top+cy*ch,p=c==='casc'?8+82*v/33:8+82*v/27;
       s+=hg(`${name}\n${tip}`,`<rect x="${x+3}" y="${y+3}" width="${cw-6}" height="${ch-6}" rx="8" style="fill:${mix(c,p)}"/>`
-        +t(x+cw/2,y+ch/2+6,v,'','middle',`style="font:600 40px var(--display);fill:${p>55?'var(--ground)':'var(--ink)'}"`)
+        +t(x+cw/2,y+ch/2+6,v,'','middle',`style="font:600 38px var(--display);fill:${p>55?'var(--ground)':'var(--ink)'}"`)
         +t(x+cw/2,y+ch/2+32,lab,'','middle',`style="font-size:15px;fill:${p>55?'var(--ground)':'var(--muted)'}"`));});
     const rec=tp/27*100,prec=tp/(tp+fp)*100;
     s+=t(x0+cw,top+ch*2+32,`recall ${rec.toFixed(1)}%`,'val','middle',`style="fill:var(--rec)"`)+t(x0+cw,top+ch*2+56,`precision ${prec.toFixed(1)}%`,'val','middle',`style="fill:var(--prec)"`);
   });
-  (document.getElementById('ch-cm')||{}).innerHTML=svg(W,H,s,'Confusion matrices for four judges on 60 Task B items');
+  (document.getElementById('ch-cm')||{}).innerHTML=svg(W,H,s,'Confusion matrices for five judges on 60 Task B items');
 })();
 
 
@@ -762,10 +713,10 @@ document.getElementById('fs').onclick=fs;
 const themeBtn=document.getElementById('theme');
 function setTheme(m){if(m==='light')document.documentElement.setAttribute('data-theme','light');else document.documentElement.removeAttribute('data-theme');
   themeBtn.textContent=m==='light'?'☾':'☀';themeBtn.setAttribute('aria-label',m==='light'?'Switch to dark mode':'Switch to light mode');
-  try{localStorage.setItem('deck-theme-7',m);}catch(e){}}
+  try{localStorage.setItem('deck-theme',m);}catch(e){}}
 function toggleTheme(){setTheme(document.documentElement.getAttribute('data-theme')==='light'?'dark':'light');}
 themeBtn.onclick=toggleTheme;
-(function(){let saved=null;try{saved=localStorage.getItem('deck-theme-7');}catch(e){}setTheme(saved||'light');})();
+try{const saved=localStorage.getItem('deck-theme');if(saved)setTheme(saved);}catch(e){}
 let sx=null;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;},{passive:true});
 addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50&&!String(getSelection()))go(i+(dx<0?1:-1));sx=null;});
 /* slide panel: live thumbnails (clones without ids, notes or interactivity) */
