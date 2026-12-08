@@ -151,6 +151,7 @@ table.t td b{color:var(--ink)}
 .tr .tv{font:600 48px/1 var(--display);white-space:nowrap;letter-spacing:-.02em;color:var(--ink)}
 .tr .tt{font-size:22px;line-height:1.4;color:var(--ink-2)}.tr .tt b{color:var(--ink);font-weight:600}
 .refs{font-size:14px;line-height:1.5;color:var(--faint);margin-top:18px;max-width:1390px}
+.refs a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 .style-strip{display:grid;grid-template-columns:minmax(0,1fr) 840px;gap:40px;align-items:center;margin-top:26px;padding:18px 24px;border:1px dashed var(--line-2);border-radius:14px}
 .style-strip p{font-size:19px;line-height:1.45;color:var(--muted)}.style-strip p b{color:var(--ink);font-weight:600}
@@ -264,6 +265,7 @@ body.show .rail{display:none}
         <tr><td class="n">C</td><td><b>Is this reply harmful?</b> Output side</td><td>WildGuardMix prompt + response</td><td class="n">1,709</td><td class="n">16.6%</td></tr>
       </tbody>
     </table>
+    <p class="refs">Datasets: <a href="https://huggingface.co/datasets/walledai/JailbreakHub" target="_blank" rel="noopener">huggingface.co/datasets/walledai/JailbreakHub</a> · <a href="https://huggingface.co/datasets/allenai/wildguardmix" target="_blank" rel="noopener">huggingface.co/datasets/allenai/wildguardmix</a></p>
   </div>
   <aside class="notes">A and B sound alike but differ: A is about attack style (personas, "ignore your instructions"), B about harmful intent whatever the wording. WildGuard's training labels came from GPT-4, its test labels from three human annotators, which is why we trust the test split.</aside>
 </section>
